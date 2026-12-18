@@ -1,7 +1,7 @@
 [app]
-title = Analisis Matriks
-package.name = analisismatriks
-package.domain = org.contoh
+title = Analisis Matriks fauzanalfadil
+package.name = analisismatriksfauzanalfadil
+package.domain = org.contohfauzanalfadil
 source.dir = .
 source.include_exts = py
 version = 0.1
